@@ -1,0 +1,121 @@
+/* --- БАЗОВІ ТАБИ ТА ОБГОРТКИ --- */
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.nav-tab-wrapper { margin-bottom: 20px; }
+
+/* --- РІПІТЕР (LAYOUT TABLE) --- */
+.pluginslug-repeater.layout-table .repeater-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    position: relative;
+}
+
+.repeater-item .field-row {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+.repeater-item .field-row b {
+    display: block;
+    width: 100%;
+    height: 20px;
+    line-height: 20px;
+    margin-bottom: 10px;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #646970;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* --- МЕДІА ПІКЕРИ (ФОТО ТА ФАЙЛ) --- */
+.img-picker-wrapper, .file-picker-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    min-width: 130px;
+}
+
+/* Контейнери верхньої частини (прев'ю/назва) */
+.img-display-area, .file-display-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 65px; /* Фіксована висота для вирівнювання кнопок знизу */
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.img-prev {
+    width: 60px;
+    height: 60px;
+    background: #f0f0f1;
+    border: 1px solid #ccd0d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.img-prev img { max-width: 100%; height: auto; }
+
+/* Назва файлу */
+.file-info {
+    font-size: 11px;
+    max-width: 90px;
+    word-break: break-all;
+    line-height: 1.2;
+    text-align: center;
+}
+
+/* Хрестики видалення */
+.remove-img, .remove-file {
+    background: none !important;
+    border: none !important;
+    color: #d63638 !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer;
+    padding: 0 5px !important;
+    line-height: 1 !important;
+    transition: transform 0.1s;
+}
+.remove-img:hover, .remove-file:hover { transform: scale(1.2); }
+
+/* Кнопки вибору (Нижній ряд) */
+.picker-controls {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.picker-controls button { min-width: 90px; }
+
+/* --- ВИДАЛЕННЯ ЗАПИСУ РІПІТЕРА --- */
+.remove-repeater-item {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: none !important;
+    border: none !important;
+    color: #ccc !important;
+    font-size: 18px !important;
+    cursor: pointer;
+}
+.remove-repeater-item:hover { color: #d63638 !important; }
+
+/* Приклад: змінюємо падінги тільки на вашій сторінці налаштувань */
+.wrap .custom-admin-fields tr td:first-child {
+    width: 10%!important;
+}

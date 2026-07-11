@@ -1,0 +1,24 @@
+Інструкція по роботі з плагіном
+
+1) Зробіть масову заміну в ваших файлах:
+
+    PluginNameSpace -> YourPluginNameSpace
+    PluginName -> YourPluginName
+    pluginslug -> yourpluginslug
+    MYPLUGIN_VERSION -> YOURPLUGIN_VERSION
+    MYPLUGIN_PATH -> YOURPLUGIN_PATH
+    MYPLUGIN_URL -> YOURPLUGIN_URL
+
+2) Задайте поля та їх типи, які потрібні для редагування в рамках:
+
+    wp-content/plugins/universal/src/Settings/Settings.php
+
+3) Використання даних (значень полів):
+use PluginNameSpace\Admin\Admin;
+$options = get_option(Admin::OPTION_NAME)
+або:
+use PluginNameSpace\Services\Services;
+$services = new Services();
+$options  = $services->get_data();
+
+
